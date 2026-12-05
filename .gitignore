@@ -1,0 +1,14 @@
+# Visual Studio temporary files
+.vs/
+
+# Build output
+Debug/
+Release/
+x64/
+x86/
+
+# Visual Studio user files
+*.suo
+*.user
+*.sdf
+*.opensdf

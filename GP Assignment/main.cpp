@@ -915,7 +915,7 @@ void DrawRightArm()
 	glScalef(1.3f, 1.3f, 2.4f);
 	glRotatef(180, 0, 1, 0);
 	glColor3f(0, 0, 0);
-	MovePart();
+	//MovePart();
 	glBindTexture(GL_TEXTURE_2D, METAL_BLACK);
 	DrawHalfSphere(0.5f, 24, 24);
 	glRotatef(-180, 0, 1, 0);
@@ -1084,7 +1084,7 @@ void DrawLeftArm()
 	//MovePart();
 	glRotatef(clawAngle, 1, 0, 0);
 	//glRotatef(-clawAngle, 1, 0, 0);
-	MovePart();
+	//MovePart();
 	DrawExcavatorBucket();
 	glPopMatrix();
 
